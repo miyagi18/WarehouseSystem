@@ -1,0 +1,17 @@
+version: '3.8'
+services:
+  # Запуск тестов
+  test:
+    image: warehouse-system:latest
+    command: ./tests/WarehouseTests -s
+    build: .
+    volumes:
+      - ./warehouse_data.txt:/app/warehouse_data.txt 
+  app:
+    image: warehouse-system:latest
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./warehouse_data.txt:/app/warehouse_data.txt
+
+  

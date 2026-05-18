@@ -1,0 +1,16 @@
+# .dockerignore
+build/
+*.sln
+*.vcxproj*
+*.user
+*.suo
+*.log
+*.txt~
+.DS_Store
+__pycache__/
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.pdb
